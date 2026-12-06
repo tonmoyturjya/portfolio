@@ -9,7 +9,7 @@
 <meta property="og:description" content="Machine learning, LLM-powered apps and AI agents in Python. IEEE-published co-author.">
 <meta property="og:image" content="https://tonmoyturjya.github.io/portfolio/assets/profile.jpg">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%231f3a5f'/><text x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-weight='700' font-size='28' fill='white'>TB</text></svg>">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 
@@ -21,8 +21,8 @@
       <a href="#about">About</a>
       <a href="#skills">Skills</a>
       <a href="#experience">Experience</a>
-      <a href="#projects">Projects</a>
       <a href="#research">Research</a>
+      <a href="#projects">Projects</a>
       <a href="#contact">Contact</a>
     </nav>
   </div>
@@ -66,19 +66,19 @@
         <div class="fact"><span class="k">Degree</span><span>M.S. Data Science, expected May 2027</span></div>
         <div class="fact"><span class="k">Focus</span><span>ML, Generative AI, Agentic AI</span></div>
         <div class="fact"><span class="k">Research</span><span>1 IEEE paper, 1 under review</span></div>
-        <div class="fact"><span class="k">Languages</span><span>English, Bengali, Hindi, German (basic)</span></div>
+        <div class="fact"><span class="k">Languages</span><span>English, Bengali, Hindi, Español (basic)</span></div>
       </div>
     </div>
 
     <h3 class="sub-h">Education</h3>
     <div class="timeline">
       <div class="t-item">
-        <div class="t-head"><b>Montclair State University</b>, Montclair, NJ<span class="date">2025 – Expected May 2027</span></div>
+        <div class="t-head"><span><b>Montclair State University</b>, Montclair, NJ</span><span class="date">2025 – Expected May 2027</span></div>
         <p class="muted">Master of Science in Data Science, Concentration in Machine Learning &amp; Artificial Intelligence</p>
         <p>Coursework: Advanced AI, Neural Networks, Predictive Modeling, Big Data Analytics</p>
       </div>
       <div class="t-item">
-        <div class="t-head"><b>American International University-Bangladesh</b>, Dhaka<span class="date">2019 – 2023</span></div>
+        <div class="t-head"><span><b>American International University-Bangladesh</b>, Dhaka</span><span class="date">2019 – 2023</span></div>
         <p class="muted">B.S. in Computer Science &amp; Engineering, Major in Information Systems · CGPA 3.38/4.00</p>
         <p>Coursework: Object-Oriented Programming, Algorithms, Software QA &amp; Testing, Computer Architecture</p>
       </div>
@@ -105,7 +105,7 @@
     <h2>Experience</h2>
     <div class="timeline">
       <div class="t-item">
-        <div class="t-head"><b>Bangladesh Bank</b> (Central Bank of Bangladesh), Dhaka<span class="date">Jan 2023 – Mar 2023</span></div>
+        <div class="t-head"><span><b>Bangladesh Bank</b> (Central Bank of Bangladesh), Dhaka</span><span class="date">Jan 2023 – Mar 2023</span></div>
         <p class="muted">Data Science Intern</p>
         <ul>
           <li>Automated the collection and cleaning of financial data from multiple sources for analysts and decision-makers.</li>
@@ -117,7 +117,35 @@
   </div>
 </section>
 
-<section id="projects" class="section alt">
+<section id="research" class="section alt">
+  <div class="wrap">
+    <h2>Research</h2>
+    <div class="paper">
+      <span class="badge pub">Published · IEEE</span>
+      <h3><a href="https://ieeexplore.ieee.org/document/11811200" target="_blank" rel="noopener">AI-Driven Optimization of Sustainable and Resilient Supply Chains for Strengthening U.S. Manufacturing Competitiveness</a></h3>
+      <p class="muted">B. Sarker, K. P. Mishu, <b>T. T. Barman</b>, N. K. Papri, A. Sarker, M. Naim · Proc. 2026 International Conference on Emerging Trends in Engineering and Computing (ETECOM), Paris, France, Oct. 2026, pp. 851–857 · DOI: 10.1109/ETECOM71863.2026.11811200</p>
+      <ul>
+        <li>Proposed a stacked ensemble (Random Forest and XGBoost combined by a logistic regression meta-learner) to predict late-delivery risk on the DataCo Smart Supply Chain dataset.</li>
+        <li>Reached 97% accuracy with a strong precision-recall balance, outperforming traditional ML baselines, and 95% accuracy in a validation case study.</li>
+      </ul>
+    </div>
+    <div class="paper">
+      <span class="badge review">Under review · Frontiers (initial acceptance, 2026)</span>
+      <h3>Graph-Augmented Temporal Learning for Predicting Late-Delivery Risk and Strengthening Resilience in Multi-Tier U.S. Manufacturing Supply Chains</h3>
+      <p class="muted">B. Sarker, K. P. Mishu, <b>T. T. Barman</b>, M. S. Ahammed · Journal manuscript</p>
+      <ul>
+        <li>Showed that the 0.89–1.00 accuracies commonly reported on the DataCo benchmark come from four data-leakage channels, and reconstructed the data-generating process behind the dataset.</li>
+        <li>Introduced DataCo-Disrupt, a benchmark with regional, supplier and capacity disruptions, and GATL, a graph-augmented temporal learning model for late-delivery risk.</li>
+      </ul>
+    </div>
+    <div class="cards two">
+      <div class="card"><h3>Certifications</h3><ul class="plain"><li>Data Science Certificate Program, Ostad (2023)</li><li>Ethical Hacking Certificate, Eshikhon.com (2021)</li></ul></div>
+      <div class="card"><h3>Languages</h3><ul class="plain"><li>English (fluent)</li><li>Bengali (fluent)</li><li>Hindi (intermediate)</li><li>Español (basic)</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="section">
   <div class="wrap">
     <h2>Projects</h2>
     <div class="feature">
@@ -153,34 +181,6 @@
         <h3>Diabetes Risk Assessment</h3><p>Logistic regression on 768 patients, 75% test accuracy.</p><ul class="tags"><li>Python</li><li>Scikit-learn</li></ul><span class="go">GitHub →</span></a>
       <a class="card link-card" href="https://github.com/tonmoyturjya/customer_purchase_data_analysis" target="_blank" rel="noopener">
         <h3>Consumer Behavior Analysis</h3><p>Exploratory analysis of purchasing trends, top categories and spend.</p><ul class="tags"><li>Python</li><li>Pandas</li></ul><span class="go">GitHub →</span></a>
-    </div>
-  </div>
-</section>
-
-<section id="research" class="section">
-  <div class="wrap">
-    <h2>Research</h2>
-    <div class="paper">
-      <span class="badge pub">Published · IEEE</span>
-      <h3><a href="https://ieeexplore.ieee.org/document/11811200" target="_blank" rel="noopener">AI-Driven Optimization of Sustainable and Resilient Supply Chains for Strengthening U.S. Manufacturing Competitiveness</a></h3>
-      <p class="muted">B. Sarker, K. P. Mishu, <b>T. T. Barman</b>, N. K. Papri, A. Sarker, M. Naim · Proc. 2026 International Conference on Emerging Trends in Engineering and Computing (ETECOM), Paris, France, Oct. 2026, pp. 851–857 · DOI: 10.1109/ETECOM71863.2026.11811200</p>
-      <ul>
-        <li>Proposed a stacked ensemble (Random Forest and XGBoost combined by a logistic regression meta-learner) to predict late-delivery risk on the DataCo Smart Supply Chain dataset.</li>
-        <li>Reached 97% accuracy with a strong precision-recall balance, outperforming traditional ML baselines, and 95% accuracy in a validation case study.</li>
-      </ul>
-    </div>
-    <div class="paper">
-      <span class="badge review">Under review · Frontiers (initial acceptance, 2026)</span>
-      <h3>Graph-Augmented Temporal Learning for Predicting Late-Delivery Risk and Strengthening Resilience in Multi-Tier U.S. Manufacturing Supply Chains</h3>
-      <p class="muted">B. Sarker, K. P. Mishu, <b>T. T. Barman</b>, M. S. Ahammed · Journal manuscript</p>
-      <ul>
-        <li>Showed that the 0.89–1.00 accuracies commonly reported on the DataCo benchmark come from four data-leakage channels, and reconstructed the data-generating process behind the dataset.</li>
-        <li>Introduced DataCo-Disrupt, a benchmark with regional, supplier and capacity disruptions, and GATL, a graph-augmented temporal learning model for late-delivery risk.</li>
-      </ul>
-    </div>
-    <div class="cards two">
-      <div class="card"><h3>Certifications</h3><ul class="plain"><li>Data Science Certificate Program, Ostad (2023)</li><li>Ethical Hacking Certificate, Eshikhon.com (2021)</li></ul></div>
-      <div class="card"><h3>Languages</h3><ul class="plain"><li>English (fluent)</li><li>Bengali (fluent)</li><li>Hindi (intermediate)</li><li>German (basic)</li></ul></div>
     </div>
   </div>
 </section>
