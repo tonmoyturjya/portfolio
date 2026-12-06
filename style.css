@@ -37,7 +37,7 @@ h1 { font-size: clamp(36px, 5.5vw, 56px); line-height: 1.08; margin: 0 0 18px; c
 .lead { font-size: 19px; color: #2c3a4d; margin: 0 0 10px; max-width: 34em; }
 .loc { color: var(--muted); margin: 0 0 26px; }
 .cta { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 22px; }
-.photo-wrap img { width: 100%; max-width: 380px; display: block; margin-left: auto; border-radius: 22px; box-shadow: 0 20px 50px rgba(31,58,95,.22); height: auto; object-fit: cover; aspect-ratio: 568 / 720; }
+.photo-wrap img { width: 100%; max-width: 380px; display: block; margin-left: auto; border-radius: 22px; box-shadow: 0 20px 50px rgba(31,58,95,.22); height: auto; object-fit: cover; aspect-ratio: 3 / 4; }
 
 .btn { display: inline-block; padding: 11px 20px; border-radius: 10px; border: 1.5px solid var(--accent); color: var(--accent); text-decoration: none; font-weight: 600; font-size: 15px; transition: .15s; }
 .btn:hover { background: #e9eff8; }
