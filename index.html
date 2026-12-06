@@ -1,262 +1,207 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tonmoy Turjya Barman | Data Analyst Portfolio</title>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <style>
-        :root {
-            --bg: #030014; /* Deeper space blue */
-            --card-bg: rgba(17, 25, 40, 0.85);
-            --accent: #915eff;
-            --text: #f3f3f3;
-            --text-dim: #aaa6c3;
-            --grid-color: rgba(145, 94, 255, 0.05);
-        }
-
-        /* Data-Themed Background */
-        body {
-            font-family: 'Inter', sans-serif;
-            background-color: var(--bg);
-            color: var(--text);
-            line-height: 1.6;
-            margin: 0;
-            overflow-x: hidden;
-            /* Blue digital grid overlay */
-            background-image: 
-                linear-gradient(var(--grid-color) 1px, transparent 1px),
-                linear-gradient(90deg, var(--grid-color) 1px, transparent 1px);
-            background-size: 50px 50px;
-        }
-
-        /* Floating Glow Effect */
-        body::before {
-            content: "";
-            position: fixed;
-            top: 0; left: 0; width: 100%; height: 100%;
-            background: radial-gradient(circle at 50% 50%, rgba(145, 94, 255, 0.08) 0%, transparent 70%);
-            z-index: -1;
-            pointer-events: none;
-        }
-
-        * { box-sizing: border-box; }
-
-        /* Hero Section */
-        .hero {
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 0 10%;
-            position: relative;
-        }
-
-        .hero-text { flex: 1.2; z-index: 2; }
-        .profile-container { flex: 0.8; display: flex; justify-content: center; z-index: 2; }
-        
-        .profile-img {
-            width: 320px;
-            height: 320px;
-            border-radius: 50%;
-            border: 3px solid var(--accent);
-            object-fit: cover;
-            box-shadow: 0 0 30px rgba(145, 94, 255, 0.4);
-        }
-
-        .hero h1 { font-family: 'Space Grotesk', sans-serif; font-size: 3.5rem; line-height: 1.1; margin-top: 10px; }
-        .hero h1 span { color: var(--accent); }
-        .location-tag { color: var(--accent); font-weight: 700; letter-spacing: 1.5px; font-size: 0.85rem; }
-
-        .social-links { margin: 20px 0; display: flex; gap: 20px; flex-wrap: wrap; align-items: center; }
-        .social-links a { color: var(--text); text-decoration: none; transition: 0.3s; font-size: 1.4rem; }
-        .social-links a:hover { color: var(--accent); transform: translateY(-3px); }
-
-        .email-btn {
-            background: var(--accent);
-            color: white !important;
-            padding: 10px 22px;
-            border-radius: 30px;
-            font-size: 0.9rem !important;
-            font-weight: 600;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            margin-left: 10px;
-        }
-
-        /* Content Sections */
-        .container { max-width: 1100px; margin: 0 auto; padding: 60px 20px; }
-        section { margin-bottom: 80px; position: relative; }
-        h2 { font-size: 2.2rem; margin-bottom: 30px; font-family: 'Space Grotesk', sans-serif; color: var(--accent); }
-
-        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 25px; }
-        
-        .card {
-            background: var(--card-bg);
-            backdrop-filter: blur(10px);
-            border: 1px solid rgba(145, 94, 255, 0.15);
-            padding: 25px;
-            border-radius: 15px;
-            transition: transform 0.3s ease;
-        }
-
-        .card:hover { transform: translateY(-5px); border-color: var(--accent); }
-
-        .tag {
-            display: inline-block;
-            background: rgba(145, 94, 255, 0.1);
-            border: 1px solid rgba(145, 94, 255, 0.2);
-            color: #d1b9ff;
-            padding: 4px 10px;
-            border-radius: 5px;
-            font-size: 0.8rem;
-            margin: 4px 4px 0 0;
-        }
-
-        .hobby-tag {
-            display: inline-block;
-            background: rgba(145, 94, 255, 0.05);
-            color: var(--text);
-            padding: 8px 16px;
-            border-radius: 30px;
-            margin: 5px;
-            font-size: 0.9rem;
-            border: 1px solid var(--accent);
-        }
-
-        .project-params { 
-            background: rgba(0, 0, 0, 0.4); 
-            padding: 12px; 
-            border-radius: 8px; 
-            margin-top: 15px; 
-            font-size: 0.85rem; 
-            color: var(--accent);
-            font-family: 'Courier New', monospace;
-            border-left: 3px solid var(--accent); 
-        }
-
-        footer { text-align: center; padding: 40px; border-top: 1px solid rgba(145, 94, 255, 0.1); color: var(--text-dim); }
-
-        @media (max-width: 900px) {
-            .hero { flex-direction: column-reverse; text-align: center; height: auto; padding: 100px 5%; }
-            .profile-img { width: 220px; height: 220px; margin-bottom: 40px; }
-            .social-links { justify-content: center; }
-            .email-btn { margin-left: 0; margin-top: 10px; }
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tonmoy Turjya Barman | Data Science &amp; AI</title>
+<meta name="description" content="Portfolio of Tonmoy Turjya Barman, M.S. Data Science candidate at Montclair State University: machine learning, generative AI and AI agents.">
+<meta property="og:title" content="Tonmoy Turjya Barman | Data Science & AI">
+<meta property="og:description" content="Machine learning, LLM-powered apps and AI agents in Python. IEEE-published co-author.">
+<meta property="og:image" content="https://tonmoyturjya.github.io/portfolio/assets/photo.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%231f3a5f'/><text x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-weight='700' font-size='28' fill='white'>TB</text></svg>">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <div class="hero">
-        <div class="hero-text">
-            <p class="location-tag">DHAKA, BANGLADESH ➔ QUEENS, NY</p>
-            <h1>Tonmoy Turjya <span>Barman</span></h1>
-            
-            <div class="social-links">
-                <a href="tel:+19297817518" title="Call Me"><i class="fas fa-phone"></i></a>
-                <a href="https://wa.me/19297817518" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
-                <a href="https://linkedin.com/in/tonmoyturjyabarman" target="_blank"><i class="fab fa-linkedin"></i></a>
-                <a href="https://github.com/tonmoyturjya" target="_blank"><i class="fab fa-github"></i></a>
-                <a href="https://www.facebook.com/tonmoybarman0" target="_blank"><i class="fab fa-facebook"></i></a>
-                <a href="https://www.instagram.com/inactive_engineer/" target="_blank"><i class="fab fa-instagram"></i></a>
-                
-                <a href="mailto:tonmoyturjyabarman@gmail.com" class="email-btn">
-                    <i class="fas fa-envelope"></i> Email Me
-                </a>
-            </div>
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top">Tonmoy<span>.</span></a>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav class="links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#research">Research</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
 
-            <p style="font-size: 1.3rem; color: var(--text-dim); margin-bottom: 15px;">Data Analyst | Machine Learning & AI Specialist</p>
-            <p style="max-width: 550px;">Pursuing **MS in Data Science at Montclair State University**. Focus on AI and modern technology for data-driven insights.</p>
-        </div>
-        <div class="profile-container">
-            <img src="image.png" alt="Tonmoy Turjya Barman" class="profile-img">
-        </div>
+<main id="top">
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Data Science · Machine Learning · AI Agents</p>
+      <h1>Tonmoy Turjya Barman</h1>
+      <p class="lead">I build predictive models, LLM-powered apps and AI agents in Python. M.S. Data Science candidate at Montclair State University and IEEE-published co-author.</p>
+      <p class="loc">Queens, NY · originally from Dhaka, Bangladesh</p>
+      <div class="cta">
+        <a class="btn primary" href="#projects">See my projects</a>
+        <a class="btn" href="mailto:tonmoyturjyabarman@gmail.com">Email me</a>
+      </div>
+      <div class="social">
+        <a href="https://linkedin.com/in/tonmoyturjyabarman" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/tonmoyturjya" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.researchgate.net/profile/Tonmoy-Turjya-Barman-2" target="_blank" rel="noopener">ResearchGate</a>
+      </div>
+    </div>
+    <div class="photo-wrap">
+      <img src="assets/photo.jpg" alt="Tonmoy Turjya Barman on the Brooklyn Bridge" width="568" height="720">
+    </div>
+  </div>
+</section>
+
+<section id="about" class="section">
+  <div class="wrap">
+    <h2>About</h2>
+    <div class="about-grid">
+      <div>
+        <p>I'm a Data Science M.S. candidate at Montclair State University, concentrating in machine learning and artificial intelligence. I work across the full path from raw data to a working product: cleaning and exploring data, training models, and shipping LLM-powered apps and multi-step AI agents.</p>
+        <p>As a Data Science Intern at Bangladesh Bank, the central bank of Bangladesh, I automated financial data cleaning and built Power BI dashboards. I'm a co-author of an IEEE paper on machine learning for supply chain risk, and a second paper has received initial acceptance at <i>Frontiers</i>.</p>
+        <p>Outside of data, I sing, play musical instruments, arrange sound and play table tennis.</p>
+      </div>
+      <div class="facts">
+        <div class="fact"><span class="k">Degree</span><span>M.S. Data Science, expected May 2027</span></div>
+        <div class="fact"><span class="k">Focus</span><span>ML, Generative AI, Agentic AI</span></div>
+        <div class="fact"><span class="k">Research</span><span>1 IEEE paper, 1 under review</span></div>
+        <div class="fact"><span class="k">Languages</span><span>English, Bengali, Hindi, German (basic)</span></div>
+      </div>
     </div>
 
-    <div class="container">
-        
-        <section id="education">
-            <h2>Education</h2>
-            <div class="grid">
-                <div class="card">
-                    <span style="color: var(--accent); font-weight: bold;">2025 - Present</span>
-                    <h3 style="margin: 10px 0;">MS in Data Science</h3>
-                    <p><strong>Montclair State University, NJ</strong></p>
-                    <p style="color: var(--accent); font-weight: 600;">Specialization: Machine Learning & AI</p>
-                    <div style="margin-top: 12px;">
-                        <span class="tag">Advanced AI</span>
-                        <span class="tag">Neural Networks</span>
-                        <span class="tag">Predictive Modeling</span>
-                        <span class="tag">Big Data Analytics</span>
-                    </div>
-                </div>
-
-                <div class="card">
-                    <span style="color: var(--accent); font-weight: bold;">2019 - 2023</span>
-                    <h3 style="margin: 10px 0;">B.Sc. in Computer Science & Engineering</h3>
-                    <p><strong>American International University-Bangladesh</strong></p>
-                    <p style="color: var(--accent); font-weight: 600;">Specialization: Information Systems</p>
-                    <div style="margin-top: 12px;">
-                        <span class="tag">Algorithms</span>
-                        <span class="tag">OOP</span>
-                        <span class="tag">SQA & Testing</span>
-                        <span class="tag">Architecture</span>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="experience">
-            <h2>Work Experience</h2>
-            <div class="card">
-                <h3>Data Science Intern</h3>
-                <p><strong>Bangladesh Bank (Central Bank)</strong> | Jan 2023 - Mar 2023</p>
-                <ul style="margin-top: 15px; margin-left: 20px; color: var(--text-dim);">
-                    <li>Analyzed financial datasets and automated cleaning with Python.</li>
-                    <li>Designed **Power BI** dashboards for KPI monitoring.</li>
-                </ul>
-            </div>
-        </section>
-
-        <section id="projects">
-            <h2>Technical Projects</h2>
-            <div class="grid">
-                <div class="card">
-                    <h3>Customer Purchase Data Analysis</h3>
-                    <p>Comprehensive EDA to identify behavior patterns.</p>
-                    <div class="project-params"><strong>Stack:</strong> Python, Pandas, Matplotlib, Seaborn</div>
-                </div>
-                <div class="card">
-                    <h3>Student Mark Predictor</h3>
-                    <p>ML model forecasting performance via demographics.</p>
-                    <div class="project-params"><strong>Stack:</strong> Linear Regression, Scikit-learn, NumPy</div>
-                </div>
-                <div class="card">
-                    <h3>Breast Cancer Diagnostic AI</h3>
-                    <p>Predictive classification for medical diagnostics.</p>
-                    <div class="project-params"><strong>Stack:</strong> KNN, Scikit-learn</div>
-                </div>
-            </div>
-        </section>
-
-        <section id="hobbies">
-            <h2>Hobbies & Interests</h2>
-            <div class="card" style="text-align: center;">
-                <div class="hobby-tag"><i class="fas fa-microphone"></i> Singing</div>
-                <div class="hobby-tag"><i class="fas fa-guitar"></i> Playing Musical Instruments</div>
-                <div class="hobby-tag"><i class="fas fa-sliders-h"></i> Sound Arrangements</div>
-                <div class="hobby-tag"><i class="fas fa-table-tennis"></i> Playing Table Tennis</div>
-            </div>
-        </section>
-
+    <h3 class="sub-h">Education</h3>
+    <div class="timeline">
+      <div class="t-item">
+        <div class="t-head"><b>Montclair State University</b>, Montclair, NJ<span class="date">2025 – Expected May 2027</span></div>
+        <p class="muted">Master of Science in Data Science, Concentration in Machine Learning &amp; Artificial Intelligence</p>
+        <p>Coursework: Advanced AI, Neural Networks, Predictive Modeling, Big Data Analytics</p>
+      </div>
+      <div class="t-item">
+        <div class="t-head"><b>American International University-Bangladesh</b>, Dhaka<span class="date">2019 – 2023</span></div>
+        <p class="muted">B.S. in Computer Science &amp; Engineering, Major in Information Systems · CGPA 3.38/4.00</p>
+        <p>Coursework: Object-Oriented Programming, Algorithms, Software QA &amp; Testing, Computer Architecture</p>
+      </div>
     </div>
+  </div>
+</section>
 
-    <footer>
-        <p>Contact: <a href="mailto:tonmoyturjyabarman@gmail.com" style="color: var(--accent); text-decoration: none;">tonmoyturjyabarman@gmail.com</a></p>
-        <p style="margin-top: 10px; font-size: 0.8rem;">&copy; 2026 Tonmoy Turjya Barman | From Dhaka to Queens</p>
-    </footer>
+<section id="skills" class="section alt">
+  <div class="wrap">
+    <h2>Technical Skills</h2>
+    <div class="cards skills">
+      <div class="card"><h3>Machine Learning</h3><ul class="tags"><li>Neural Networks</li><li>Linear / Logistic Regression</li><li>KNN</li><li>Random Forest</li><li>XGBoost</li><li>Scikit-learn</li></ul></div>
+      <div class="card"><h3>Generative AI</h3><ul class="tags"><li>Anthropic Claude API</li><li>OpenAI GPT</li><li>Google Gemini</li><li>LLM-based answer scoring</li></ul></div>
+      <div class="card"><h3>Agentic AI</h3><ul class="tags"><li>Multi-step LLM agents</li><li>Structured outputs (Pydantic)</li><li>Playwright automation</li><li>Human-in-the-loop approval</li><li>Audit logging</li><li>Claude Code</li></ul></div>
+      <div class="card"><h3>Data Analysis</h3><ul class="tags"><li>Pandas</li><li>NumPy</li><li>EDA</li><li>Data Cleaning</li><li>Statistical Modeling</li></ul></div>
+      <div class="card"><h3>Programming</h3><ul class="tags"><li>Python</li><li>SQL</li><li>R</li><li>C++</li><li>C#</li><li>JavaScript</li><li>Flask</li><li>REST APIs</li></ul></div>
+      <div class="card"><h3>Visualization &amp; Reporting</h3><ul class="tags"><li>Power BI</li><li>Matplotlib</li><li>KPI Dashboards</li></ul></div>
+    </div>
+  </div>
+</section>
 
+<section id="experience" class="section">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <div class="timeline">
+      <div class="t-item">
+        <div class="t-head"><b>Bangladesh Bank</b> (Central Bank of Bangladesh), Dhaka<span class="date">Jan 2023 – Mar 2023</span></div>
+        <p class="muted">Data Science Intern</p>
+        <ul>
+          <li>Automated the collection and cleaning of financial data from multiple sources for analysts and decision-makers.</li>
+          <li>Built and maintained interactive Power BI dashboards that tracked key performance indicators in near real time.</li>
+          <li>Worked with cross-functional teams to turn data findings into clear recommendations for stakeholders.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="section alt">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <div class="feature">
+      <div class="feature-head">
+        <div><h3>InterviewPro: AI Mock Interview Coach</h3><p class="muted">Generative AI course project (CSIT 559), team of four · Fall 2026</p></div>
+        <div class="links-row"><a class="btn small primary" href="https://tonmoyturjya.github.io/interviewpro-ai-mock-interview-coach/" target="_blank" rel="noopener">Live demo</a><a class="btn small" href="https://github.com/tonmoyturjya/interviewpro-ai-mock-interview-coach" target="_blank" rel="noopener">GitHub</a></div>
+      </div>
+      <ul>
+        <li>Reads a job description, detects the role, seniority and required skills, and runs a tailored mock interview answered by voice or text.</li>
+        <li>LLMs score each answer on relevance, structure, depth and communication, with a model answer and a likely follow-up question; a rule-based offline coach takes over if an API call fails.</li>
+        <li>Reports flag required job skills a candidate never mentioned, with progress analytics and a Chrome/Edge extension that starts a practice interview from any job post.</li>
+      </ul>
+      <ul class="tags"><li>Python</li><li>Flask</li><li>Claude</li><li>GPT</li><li>Gemini</li><li>JavaScript</li></ul>
+    </div>
+    <div class="feature">
+      <div class="feature-head">
+        <div><h3>Job Finder &amp; Application Agent</h3><p class="muted">Personal project: agentic AI · Nov 2026</p></div>
+        <div class="links-row"><a class="btn small primary" href="https://tonmoyturjya.github.io/job-finder-agent/" target="_blank" rel="noopener">Live demo</a><a class="btn small" href="https://github.com/tonmoyturjya/job-finder-agent" target="_blank" rel="noopener">GitHub</a></div>
+      </div>
+      <ul>
+        <li>A multi-step agent that reads a CV, pulls listings from three job APIs and three ATS boards (Greenhouse, Lever, Ashby), and ranks them with hard filters, a rule score and Claude semantic scoring on the shortlist.</li>
+        <li>Generates a tailored resume and cover letter per job with Claude structured outputs (Pydantic), plus a deterministic fact check that blocks invented content; exports DOCX, PDF, Markdown and LaTeX.</li>
+        <li>Fills applications with Playwright under guardrails: preview, review and auto modes, rate limits, CAPTCHA and login hand-off to a human, and a SQLite audit log with an HTML dashboard.</li>
+      </ul>
+      <ul class="tags"><li>Python</li><li>Claude API</li><li>Pydantic</li><li>Playwright</li><li>SQLite</li></ul>
+    </div>
+    <div class="cards">
+      <a class="card link-card" href="https://github.com/tonmoyturjya/Students-Mark-Predictor" target="_blank" rel="noopener">
+        <h3>Student Performance Predictor</h3><p>Linear regression on what drives student grades.</p><ul class="tags"><li>Python</li><li>Pandas</li><li>Scikit-learn</li></ul><span class="go">GitHub →</span></a>
+      <a class="card link-card" href="https://github.com/tonmoyturjya/Breast-Cancer-Wisconsin-Diagnostic-Data-Analysis" target="_blank" rel="noopener">
+        <h3>Breast Cancer Diagnostic Classifier</h3><p>KNN model on the Wisconsin diagnostic data with 93% test accuracy.</p><ul class="tags"><li>Python</li><li>Scikit-learn</li></ul><span class="go">GitHub →</span></a>
+      <a class="card link-card" href="https://github.com/tonmoyturjya/Diabetes-Risk-Assessment-Using-Machine-Learning-Model-Logistic-Regression-" target="_blank" rel="noopener">
+        <h3>Diabetes Risk Assessment</h3><p>Logistic regression on 768 patients, 75% test accuracy.</p><ul class="tags"><li>Python</li><li>Scikit-learn</li></ul><span class="go">GitHub →</span></a>
+      <a class="card link-card" href="https://github.com/tonmoyturjya/customer_purchase_data_analysis" target="_blank" rel="noopener">
+        <h3>Consumer Behavior Analysis</h3><p>Exploratory analysis of purchasing trends, top categories and spend.</p><ul class="tags"><li>Python</li><li>Pandas</li></ul><span class="go">GitHub →</span></a>
+    </div>
+  </div>
+</section>
+
+<section id="research" class="section">
+  <div class="wrap">
+    <h2>Research</h2>
+    <div class="paper">
+      <span class="badge pub">Published · IEEE</span>
+      <h3><a href="https://ieeexplore.ieee.org/document/11811200" target="_blank" rel="noopener">AI-Driven Optimization of Sustainable and Resilient Supply Chains for Strengthening U.S. Manufacturing Competitiveness</a></h3>
+      <p class="muted">B. Sarker, K. P. Mishu, <b>T. T. Barman</b>, N. K. Papri, A. Sarker, M. Naim · Proc. 2026 International Conference on Emerging Trends in Engineering and Computing (ETECOM), Paris, France, Oct. 2026, pp. 851–857 · DOI: 10.1109/ETECOM71863.2026.11811200</p>
+      <ul>
+        <li>Proposed a stacked ensemble (Random Forest and XGBoost combined by a logistic regression meta-learner) to predict late-delivery risk on the DataCo Smart Supply Chain dataset.</li>
+        <li>Reached 97% accuracy with a strong precision-recall balance, outperforming traditional ML baselines, and 95% accuracy in a validation case study.</li>
+      </ul>
+    </div>
+    <div class="paper">
+      <span class="badge review">Under review · Frontiers (initial acceptance, 2026)</span>
+      <h3>Graph-Augmented Temporal Learning for Predicting Late-Delivery Risk and Strengthening Resilience in Multi-Tier U.S. Manufacturing Supply Chains</h3>
+      <p class="muted">B. Sarker, K. P. Mishu, <b>T. T. Barman</b>, M. S. Ahammed · Journal manuscript</p>
+      <ul>
+        <li>Showed that the 0.89–1.00 accuracies commonly reported on the DataCo benchmark come from four data-leakage channels, and reconstructed the data-generating process behind the dataset.</li>
+        <li>Introduced DataCo-Disrupt, a benchmark with regional, supplier and capacity disruptions, and GATL, a graph-augmented temporal learning model for late-delivery risk.</li>
+      </ul>
+    </div>
+    <div class="cards two">
+      <div class="card"><h3>Certifications</h3><ul class="plain"><li>Data Science Certificate Program, Ostad (2023)</li><li>Ethical Hacking Certificate, Eshikhon.com (2021)</li></ul></div>
+      <div class="card"><h3>Languages</h3><ul class="plain"><li>English (fluent)</li><li>Bengali (fluent)</li><li>Hindi (intermediate)</li><li>German (basic)</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section contact">
+  <div class="wrap">
+    <h2>Get in touch</h2>
+    <p>I'm open to data science, machine learning and AI roles and internships. The quickest way to reach me is email.</p>
+    <a class="btn primary big" href="mailto:tonmoyturjyabarman@gmail.com">tonmoyturjyabarman@gmail.com</a>
+    <div class="social center">
+      <a href="https://linkedin.com/in/tonmoyturjyabarman" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/tonmoyturjya" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.researchgate.net/profile/Tonmoy-Turjya-Barman-2" target="_blank" rel="noopener">ResearchGate</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer"><div class="wrap">© <span id="year">2026</span> Tonmoy Turjya Barman</div></footer>
+
+<script src="script.js"></script>
 </body>
 </html>
